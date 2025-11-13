@@ -1,0 +1,7 @@
+# Environment configuration for the server
+PORT=4000
+JWT_SECRET=replace_with_a_strong_secret
+DB_FILE=./database.sqlite
+# default owner credentials (only used for initial seed)
+DEFAULT_OWNER_USERNAME=owner
+DEFAULT_OWNER_PASSWORD=owner
